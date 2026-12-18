@@ -1,0 +1,2 @@
+datasets:
+  - json_path: /data/disk1/projects/pzh/JUDO/reproduction/JUDO_7B_rkGkxlsy/data/domain.jsonl
