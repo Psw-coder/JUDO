@@ -1,4 +1,15 @@
-# JUDO (ICLR 2026)
+# JUDO
+
+This research fork extends [JUDO](https://github.com/woodavid31/JUDO) with reference-conditioned visual feature prediction and paired anomaly supervision for Qwen2.5-VL-7B.
+
+- [Predictive training and evaluation](predictive/README.md)
+- [Training loop](predictive/full_train.py) and [prediction heads](predictive/heads.py)
+- [JUDO-style MMAD generation](predictive/judo_generate.py) and [paired score analysis](predictive/judo_results.py)
+- [JUDO reproduction](reproduction/JUDO_7B_rkGkxlsy/RUN.md) and [experiment notes](EXPERIMENT_LOG.md)
+
+Datasets, model weights, feature caches and per-question outputs are kept outside version control. The scripts use local paths for the data and environment. Check them before launching a run.
+
+## Original JUDO overview (ICLR 2026)
 
 Official implementation of  
 [**"JUDO: A Juxtaposed Domain-oriented Multimodal Reasoner for Industrial Anomaly QA"**](https://openreview.net/forum?id=XW4mROtaVb&referrer=%5BAuthor+Console%5D%28%2Fgroup%3Fid%3DICLR.cc%2F2026%2FConference%2FAuthors%23your-submissions%29)
